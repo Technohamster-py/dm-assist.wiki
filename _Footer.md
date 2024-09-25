@@ -1,0 +1,1 @@
+[Report bug](https://github.com/Technohamster-py/dm-assist/issues/new)
