@@ -18,6 +18,6 @@ Settings can be accessed via the menu panel `Campaign -> Settings` or by using t
 ## Initiative Tracker
 ![settings-tracker.png](illustrations/settings-tracker.png)
 - **Shared fields** – determines which tracker fields are shown in the player window.
-  [details](#shared-access)
+  [details](https://github.com/Technohamster-py/dm-assist/wiki/Initiative-Tracker#shared-access)
 - **HP display mode** – defines how character health is shown in the player window
-  [details](#hp-display-modes)
+  [details](https://github.com/Technohamster-py/dm-assist/wiki/Initiative-Tracker#hp-display-modes)

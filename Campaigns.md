@@ -25,7 +25,7 @@ A navigation tree appears on the left side.
 Hovering over an element shows interaction buttons.
 
 - Click <img src="static/add.svg" width="20"> on a character to add them to the current encounter or
-  <img src="static/edit.svg" width="20"> to open the [editor](#character-editor).
+  <img src="static/edit.svg" width="20"> to open the [editor](https://github.com/Technohamster-py/dm-assist/wiki/Character-editor).
 
 - Click <img src="static/add.svg" width="20"> on an encounter to add it or
   <img src="static/upload.svg" width="20"> to replace the current one.

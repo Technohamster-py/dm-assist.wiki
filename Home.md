@@ -22,12 +22,12 @@ For the installer, run the file and follow the instructions. For the archive, ex
 the DM-assist executable.
 
 # Table of Contents
-  - [Settings](settings.md)
-  - [Music](music.md)
-  - [Initiative Tracker](Initiative-Tracker.md)
-  - [Map](Map.md)
-  - [Campaigns](Campaigns.md)
-  - [Character Editor](Character-editor.md)
+  - [Settings](https://github.com/Technohamster-py/dm-assist/wiki/settings)
+  - [Music](https://github.com/Technohamster-py/dm-assist/wiki/music)
+  - [Initiative Tracker](https://github.com/Technohamster-py/dm-assist/wiki/Initiative-Tracker)
+  - [Map](https://github.com/Technohamster-py/dm-assist/wiki/Map)
+  - [Campaigns](https://github.com/Technohamster-py/dm-assist/wiki/Campaigns)
+  - [Character Editor](https://github.com/Technohamster-py/dm-assist/wiki/Character-editor)
 
 # Known Issues:
 - It is not recommended to use any style other than Fusion (the default) or Windows 11 with the dark theme.
