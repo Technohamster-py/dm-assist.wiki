@@ -1,5 +1,5 @@
 # If you already have localization .qm file
-You can download localisation [here](https://github.com/Technohamster-py/dm-assist/issues/42)
+You can download localization [here](https://github.com/Technohamster-py/dm-assist/issues/42)
 
 Add localization file to `/translations` folder in the application folder and the new languages will be available in the settings the next time you open them.
 
