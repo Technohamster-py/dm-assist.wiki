@@ -1,4 +1,6 @@
 # If you already have localization .qm file
+You can download localisation [here](https://github.com/Technohamster-py/dm-assist/issues/42)
+
 Add localization file to `/translations` folder in the application folder and the new languages will be available in the settings the next time you open them.
 
 # If you want to create your own localization
@@ -12,4 +14,4 @@ After creating translation files using lupdate, editing them for the desired lan
 add .qm files to the `/translations` folder in the application folder and the new languages will be available in the settings the next time you open them.
 
 ## Share your localization
-Don't leave other people without a translation! Post it [here](https://github.com/Technohamster-py/dm-assist/issues/42 ) to enable others to use it too. 
+Don't leave other people without a translation! Post it [here](https://github.com/Technohamster-py/dm-assist/issues/42) to enable others to use it too. 
