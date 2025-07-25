@@ -1,8 +1,10 @@
 ## Welcome to the dm-assist wiki!
 
-**English version of wiki is still in progress**
+# DM-assist
+A tool to assist dungeon masters in tabletop role-playing games
 
-If you want to contribute in this project - follow to [developer](https://github.com/Technohamster-py/dm-assist/wiki/For-developers) section.
-
-If you want to read user manual - follow to [tutorial](https://github.com/Technohamster-py/dm-assist/wiki/User-manual) section.
+# Short Description
+This tool originated from the idea that it's inconvenient to make several clicks to switch music during a tabletop RPG session.
+Gradually, the project gained new features, eventually evolving into a more convenient, modern, and intuitive alternative to
+DM helper.
 
