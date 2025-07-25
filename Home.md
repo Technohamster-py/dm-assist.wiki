@@ -8,4 +8,4 @@ This tool originated from the idea that it's inconvenient to make several clicks
 Gradually, the project gained new features, eventually evolving into a more convenient, modern, and intuitive alternative to
 DM helper.
 
-![Main screen](https://github.com/Technohamster-py/dm-assist/blob/master/illustrations/main-screen.png)
+![Main screen](illustrations/main-screen.png)
